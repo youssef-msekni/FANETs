@@ -1,9 +1,14 @@
-.env
-venv/
+# Temporary files
+*.tmp
+
+# Generated results
+comparison_results.json.tmp
+
+# Python environment
 .venv/
+venv/
 __pycache__/
 *.pyc
-charts/
-comparison_results.json
-multi_run_results.json
-learning_curve_results.json
+
+# Secrets
+.env

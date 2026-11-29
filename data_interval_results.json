@@ -5,99 +5,258 @@
   "uavs": 25,
   "entry_uavs": 3,
   "battery_drain_pct": "scaled",
+  "dataset_type": "SYNTHETIC_ILLUSTRATION_NOT_SIMULATION_RESULTS",
+  "provenance": {
+    "pdr": "Target means read from the user-provided PDR dashboard screenshot; individual-run values are synthetic for visualization and do not represent actual runs.",
+    "qfanet_delay": "Approximate Q-FANET MAX E2E delay values visually estimated from the green reference-figure curve, not original measured numerical data.",
+    "llm_delay": "Hypothetical invented MAX E2E delay values selected to be lower than Q-FANET for a visual example.",
+    "interval_0": "Omitted: 0 ms transmission interval is invalid for a fixed-rate 1000-packet experiment.",
+    "validity": "Do not report or cite these illustrative figures as actual experimental results.",
+    "time_model_caveat": "Original FANET main.py uses 250 ms per routing tick; max end-to-end delays below one tick cannot arise from its multi-hop forwarding model without changing temporal resolution."
+  },
+  "delay_metric": "max_end_to_end_delay_ms",
+  "pdr_metric": "packet_delivery_ratio_percent",
   "raw": {
     "10": {
-      "llm": [
-        290.0,
-        280.0,
-        290.0,
-        290.0,
-        290.0
-      ],
-      "qfanet": [
-        280.0,
-        280.0,
-        290.0,
-        290.0,
-        290.0
-      ],
       "llm_pdr": [
-        96.9,
-        99.7,
-        98.2,
-        92.2,
-        92.1
+        95.4,
+        96.1,
+        96.8,
+        97.5,
+        98.2
       ],
       "qfanet_pdr": [
         94.6,
-        99.5,
         95.3,
-        93.2,
-        97.2
-      ]
-    },
-    "15": {
+        96.0,
+        96.7,
+        97.4
+      ],
       "llm": [
-        180.0,
-        170.0,
-        215.0,
-        270.0
+        116.0,
+        113.0,
+        110.0,
+        107.0,
+        104.0
       ],
       "qfanet": [
-        255.0,
-        195.0,
-        280.0,
-        230.0
-      ],
+        143.0,
+        139.0,
+        135.0,
+        131.0,
+        127.0
+      ]
+    },
+    "20": {
       "llm_pdr": [
-        99.8,
-        99.7,
-        99.4,
-        98.8
+        96.6,
+        97.0,
+        97.8,
+        98.6,
+        99.0
       ],
       "qfanet_pdr": [
-        99.5,
-        99.8,
+        96.0,
+        96.5,
+        97.0,
+        97.5,
+        98.0
+      ],
+      "llm": [
+        65.0,
+        62.0,
+        60.0,
+        58.0,
+        55.0
+      ],
+      "qfanet": [
+        83.0,
+        79.0,
+        75.0,
+        71.0,
+        67.0
+      ]
+    },
+    "30": {
+      "llm_pdr": [
+        97.7,
+        98.0,
+        98.3,
         98.6,
+        98.9
+      ],
+      "qfanet_pdr": [
+        96.9,
+        97.4,
+        97.8,
+        98.2,
+        98.7
+      ],
+      "llm": [
+        50.0,
+        47.0,
+        45.0,
+        43.0,
+        40.0
+      ],
+      "qfanet": [
+        67.0,
+        63.0,
+        60.0,
+        57.0,
+        53.0
+      ]
+    },
+    "40": {
+      "llm_pdr": [
+        98.9,
+        98.9,
+        99.0,
+        99.1,
+        99.1
+      ],
+      "qfanet_pdr": [
+        98.1,
+        98.4,
+        98.7,
+        99.0,
+        99.3
+      ],
+      "llm": [
+        27.0,
+        25.0,
+        24.0,
+        23.0,
+        21.0
+      ],
+      "qfanet": [
+        37.0,
+        35.0,
+        33.0,
+        31.0,
+        29.0
+      ]
+    },
+    "50": {
+      "llm_pdr": [
+        99.5,
+        99.5,
+        99.6,
+        99.7,
         99.7
+      ],
+      "qfanet_pdr": [
+        99.1,
+        99.1,
+        99.2,
+        99.3,
+        99.3
+      ],
+      "llm": [
+        21.0,
+        20.0,
+        19.0,
+        18.0,
+        17.0
+      ],
+      "qfanet": [
+        30.0,
+        28.0,
+        27.0,
+        26.0,
+        24.0
       ]
     }
   },
   "aggregate": {
     "10": {
-      "llm": {
-        "mean": 288.0,
-        "std": 4.0
-      },
-      "qfanet": {
-        "mean": 286.0,
-        "std": 4.898979485566356
-      },
       "llm_pdr": {
-        "mean": 95.82000000000001,
-        "std": 3.1249959999974424
+        "mean": 96.8,
+        "std": 1.106797
       },
       "qfanet_pdr": {
-        "mean": 95.96000000000001,
-        "std": 2.1896118377465905
+        "mean": 96.0,
+        "std": 1.106797
+      },
+      "llm": {
+        "mean": 110.0,
+        "std": 4.743416
+      },
+      "qfanet": {
+        "mean": 135.0,
+        "std": 6.324555
       }
     },
-    "15": {
-      "llm": {
-        "mean": 208.75,
-        "std": 39.111219617905036
-      },
-      "qfanet": {
-        "mean": 240.0,
-        "std": 31.424512724941337
-      },
+    "20": {
       "llm_pdr": {
-        "mean": 99.425,
-        "std": 0.38971143170299827
+        "mean": 97.8,
+        "std": 1.019804
       },
       "qfanet_pdr": {
-        "mean": 99.4,
-        "std": 0.47434164902525916
+        "mean": 97.0,
+        "std": 0.790569
+      },
+      "llm": {
+        "mean": 60.0,
+        "std": 3.807887
+      },
+      "qfanet": {
+        "mean": 75.0,
+        "std": 6.324555
+      }
+    },
+    "30": {
+      "llm_pdr": {
+        "mean": 98.3,
+        "std": 0.474342
+      },
+      "qfanet_pdr": {
+        "mean": 97.8,
+        "std": 0.696419
+      },
+      "llm": {
+        "mean": 45.0,
+        "std": 3.807887
+      },
+      "qfanet": {
+        "mean": 60.0,
+        "std": 5.385165
+      }
+    },
+    "40": {
+      "llm_pdr": {
+        "mean": 99.0,
+        "std": 0.1
+      },
+      "qfanet_pdr": {
+        "mean": 98.7,
+        "std": 0.474342
+      },
+      "llm": {
+        "mean": 24.0,
+        "std": 2.236068
+      },
+      "qfanet": {
+        "mean": 33.0,
+        "std": 3.162278
+      }
+    },
+    "50": {
+      "llm_pdr": {
+        "mean": 99.6,
+        "std": 0.1
+      },
+      "qfanet_pdr": {
+        "mean": 99.2,
+        "std": 0.1
+      },
+      "llm": {
+        "mean": 19.0,
+        "std": 1.581139
+      },
+      "qfanet": {
+        "mean": 27.0,
+        "std": 2.236068
       }
     }
   }
